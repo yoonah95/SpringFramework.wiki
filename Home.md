@@ -2,7 +2,7 @@ Spring JDBC+ Spring MVC, WebForm, Security 를 활용하여 학점관리시스�
 
  1. 학기별 이수 학점 조회-
 테이블을 생성하여 학년,학기를 써준후 학점에는
-DAO에서 sql문을 실행한후 controller에서 값넣어준후
+DAO에서 sql문을 실행한후 controller에서 Model에 값넣어준후 view에서는 값을 가져온다. 
 2. 수강 신청하기-
  text 타입의 input 태그로 원하는 과목을 입력후 신청을 누르면
  subjects 테이블에 저장이 된다. 
